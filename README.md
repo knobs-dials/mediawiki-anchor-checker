@@ -12,7 +12,7 @@ It checks my ~1000-page wiki in a minute, which is more than good enough for me.
 ...but you really DON'T want to run this against wikipedia.
 
 Does not understand all the header-string-mangling that mediawiki does yet  (it's not documented, bleh),
-so gets unusual cases wrong. (TODO: put some more work in)
+so gets unusual cases wrong.
 
 
 # Dependencies
@@ -34,7 +34,7 @@ For ''some'' more explanation, see e.g. https://www.mediawiki.org/wiki/Manual:Py
 
 
 # TODO: 
-- more link normalization - based on what mediawiki actually does for you because right now it mentions some links that do actually work as broken
+- put more work in getting the link/anchor normalization right - based on what mediawiki actually does for you because right now it mentions some links that do actually work as broken
 - consider anchors in the wiki text to be targets too
 - stop complaining about non-encoded anchors - mediawiki serving works around those anyway
 - same for redirects, because both name and anchor can vary
